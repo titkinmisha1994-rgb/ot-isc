@@ -1,4 +1,5 @@
 # Сайт ООО «ИСЦ»
 Товары и цены: `data/catalog.json`. После правки: `node build.mjs`, затем commit и push.
-- Сейчас сайт закрыт от поисковиков (`noindex`). Открыть: `node build.mjs --index`.
-- Свой домен: `node build.mjs --index --base https://домен/`
+- Сайт открыт для поисковиков. Закрыть: `node build.mjs --noindex`.
+- Свой домен: `node build.mjs --base https://домен/`
+- Оценки на картах (`RATE`, `RD` в build.mjs) обновлять вручную.
